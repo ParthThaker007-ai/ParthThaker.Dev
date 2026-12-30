@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="light" />
     <title>Parth Thaker — Aether Observatory</title>
     <link rel="icon" type="image/png" href="logo.png" />
     <link rel="shortcut icon" type="image/png" href="logo.png" />
@@ -1529,9 +1529,82 @@
         }
         /* ====================================================== */
     </style>
+<style id="trust-theme">
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+:root{--navy:#1E3A5F;--gold:#C9A227;--gold-text:#7F6410;--link:#2563EB;--line:#E5E7EB;--muted:#F3F4F6;
+--bg-deep:#fff;--bg-space:#fff;--surface:#fff;--text-primary:#1F2937;--text-secondary:#374151;--text-muted:#4B5563;
+--accent-blue:#1E3A5F;--accent-cyan:#1E3A5F;--accent-purple:#1E3A5F;--accent-emerald:#047857;
+--border-subtle:#E5E7EB;--border-glow:#C9A227;--font-sans:Inter,system-ui,sans-serif;--font-mono:Inter,system-ui,sans-serif;
+--radius-sm:0px;--radius-md:0px;--radius-lg:0px;--radius-xl:0px}
+html{color-scheme:light;scrollbar-color:#1E3A5F #F3F4F6}
+body{cursor:auto;line-height:1.6;overflow-x:clip}
+#cosmic-canvas,#cursor-glow,.star-glow,.orbital-card::before,.btn-stellar::after,.nav-brand-dot{display:none}
+h1,h2,.hero-name,.r-title,.orbital-stat-val,.m-val,.collaborate-info-panel h3{font-family:Georgia,"Times New Roman",serif;font-weight:400!important;color:var(--navy)!important}
+.nav-cosmic,.nav-cosmic:hover{top:0;margin:0;border:0;border-bottom:3px solid var(--gold);background:#fff;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+.nav-brand{color:var(--navy);font-weight:700;font-size:14px}
+.nav-links a{font-size:13px;letter-spacing:.02em;text-transform:none;border-radius:0}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);background:var(--muted);border-color:transparent;border-bottom-color:var(--gold)}
+.nav-status{font-size:12px}
+.hero-cosmic{background:var(--navy);box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax);padding:72px 0;grid-template-columns:1.3fr 1fr}
+.hero-name,.hero-name .highlight{color:#fff!important;background:none;-webkit-text-fill-color:#fff;font-weight:400;line-height:1.05}
+.hero-constellation{color:var(--gold);font-size:14px;font-weight:600;letter-spacing:.06em}
+.hero-constellation::before{animation:none;color:var(--gold)}
+.hero-subtitle{color:#E5E7EB;font-size:15px}
+.hero-desc{color:#F3F4F6;font-size:16px;max-width:60ch}
+.hero-desc .em{color:#fff;border-bottom:2px solid var(--gold)}
+.hero-cosmic .btn-stellar{background:var(--gold);color:var(--navy)}
+.hero-cosmic .btn-cv{color:#fff;border-color:var(--gold)}
+.btn-stellar,.btn-orbital,.btn-cv{border-radius:0;box-shadow:none;font-size:13px!important;font-weight:600;letter-spacing:.03em;transition:filter .15s,background-color .15s}
+.btn-stellar{background:var(--gold);color:var(--navy)}
+.btn-orbital,.btn-cv{border:1px solid var(--navy);color:var(--navy)}
+.btn-stellar:hover,.btn-orbital:hover,.btn-cv:hover{filter:brightness(1.1);box-shadow:none;transform:none}
+.orbital-card,.orbital-card:hover{border:0;border-top:4px solid var(--gold);box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.orbital-photo{border:3px solid var(--gold);box-shadow:none;width:112px;height:112px}
+.orbital-field{font-size:13px}
+.credentials{display:block;padding:28px 0 0}
+.credentials .orbital-stat-row{margin:0}
+.credentials .orbital-stat{display:flex;align-items:center;justify-content:center;gap:14px;padding:16px;background:var(--muted);border:0;border-left:3px solid var(--gold)}
+.orbital-stat-lbl{font-size:13px;margin:0;letter-spacing:.04em}
+.section-sigil{font-size:15px;font-weight:600;color:var(--gold-text);letter-spacing:.06em}
+.sigil-icon{animation:none!important;box-shadow:none!important;background:var(--gold)!important;border-radius:0!important}
+.research-star,.stack-cluster,.collaborate-info-panel,.collaborate-form-panel{border:1px solid var(--line);border-top:3px solid var(--navy);box-shadow:none;backdrop-filter:none}
+.research-star:hover,.stack-cluster:hover,.collaborate-info-panel:hover,.collaborate-form-panel:hover{border-color:var(--line);border-top-color:var(--gold);box-shadow:0 8px 24px rgba(30,58,95,.12);transform:none}
+.r-title{font-size:21px}.r-desc{font-size:14px}
+.r-id{color:var(--gold-text)!important;font-size:12px!important;font-weight:600}
+.r-tag,.si-level{font-size:11px!important;border-radius:0!important;background:var(--muted)}
+.r-explore,.stack-cluster-title{font-size:13px!important;font-weight:600}
+.card-actions .btn-orbital,.si-level{color:var(--navy)!important;border-color:var(--navy)!important}
+.stack-item{font-size:14px}.stack-item:hover,.collaborate-link-item:hover{background:var(--muted);color:var(--navy)}
+.collaborate-link-item{color:var(--link);overflow-wrap:anywhere;font-size:14px}
+.form-cosmic input,.form-cosmic textarea{background:#fff;color:#1F2937;border:1px solid #6B7280;font-size:15px}
+.footer-cosmic{background:var(--navy);box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax);color:#fff;border:0;font-size:12px}
+.explainer-panel{border-top:4px solid var(--gold);box-shadow:none}
+.explainer-close{color:var(--navy);background:var(--muted)}
+#explainer-content span{color:#374151!important;box-shadow:none}
+.explainer-visual,.explainer-metric,.flow-box{background:var(--muted)}
+.flow-box{border-color:var(--navy)!important;box-shadow:none}.flow-box .fb-title{color:var(--navy)}
+.flow-box .fb-sub,.flow-caption,.pipeline-row-label{font-size:11px}
+#aethor-iframe-wrapper{border:2px solid var(--gold);box-shadow:none}
+#aethor-round-btn,#aethor-round-btn:hover{border:3px solid var(--gold);background:var(--navy);box-shadow:0 6px 18px rgba(30,58,95,.35);animation:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.research-star:focus-visible{outline:3px solid var(--link)!important;outline-offset:3px}
+.hero-cosmic :focus-visible{outline-color:#fff!important}
+.reveal{opacity:0;translate:0 16px}
+.reveal.seen{opacity:1;translate:none;transition:opacity .6s,translate .6s,box-shadow .2s}
+#intro{position:fixed;inset:0;z-index:100000;background:#1E3A5F;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:away .5s 2.4s forwards}
+#intro strong{font:400 clamp(2rem,6vw,3rem) Georgia,serif}
+#intro i{width:min(280px,70vw);height:3px;background:#C9A227;transform-origin:left;animation:grow 2.2s ease-in-out both}
+#intro span{font-size:14px;color:#E5E7EB}
+#intro button{background:none;border:1px solid #C9A227;color:#fff;padding:8px 20px;cursor:pointer}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes away{to{opacity:0;visibility:hidden}}
+@media(max-width:1000px){.hero-cosmic{grid-template-columns:1fr;padding:40px 0}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}.reveal{opacity:1;translate:none}*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 
 <body>
+<div id="intro"><strong>Parth Thaker</strong><i></i><span>Initializing research profile…</span><button type="button" onclick="this.parentNode.remove()">Skip intro</button></div>
+<script>try{if(sessionStorage.getItem('intro'))document.getElementById('intro').remove();else sessionStorage.setItem('intro','1')}catch(e){}</script>
 
     <!-- COSMIC CANVAS -->
     <canvas id="cosmic-canvas" aria-hidden="true"></canvas>
@@ -1603,7 +1676,12 @@
                         <span class="orbital-field-key">papers</span>
                         <span class="orbital-field-val">3 active</span>
                     </div>
-                    <div class="orbital-stat-row">
+                    
+                </div>
+            </div>
+        </section>
+<section class="credentials" aria-label="Credentials">
+<div class="orbital-stat-row">
                         <div class="orbital-stat">
                             <div class="orbital-stat-val">3</div>
                             <div class="orbital-stat-lbl">Papers</div>
@@ -1617,9 +1695,7 @@
                             <div class="orbital-stat-lbl">Projects</div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
+</section>
 
         <!-- RESEARCH CARDS -->
         <section id="research" class="section-orbit" aria-labelledby="research-heading">
@@ -1775,10 +1851,10 @@
                     <a href="mailto:thakerparth12@gmail.com" class="collaborate-link-item">
                         <div class="collaborate-link-icon">✉️</div> thakerparth12@gmail.com
                     </a>
-                    <a href="https://github.com/" target="_blank" rel="noopener" class="collaborate-link-item">
+                    <a href="https://github.com/ParthThaker007-ai" target="_blank" rel="noopener" class="collaborate-link-item">
                         <div class="collaborate-link-icon">🐙</div> https://github.com/ParthThaker007-ai
                     </a>
-                    <a href="https://linkedin.com/" target="_blank" rel="noopener" class="collaborate-link-item">
+                    <a href="https://www.linkedin.com/in/parth-thaker-71a519220" target="_blank" rel="noopener" class="collaborate-link-item">
                         <div class="collaborate-link-icon">💼</div> www.linkedin.com/in/parth-thaker-71a519220
                     </a>
                     <div style="margin-top:16px;padding:16px;background:rgba(52,211,153,0.05);border-radius:var(--radius-md);border:1px solid rgba(52,211,153,0.15);">
@@ -2370,6 +2446,17 @@
         console.log('%c📊 Projects auto-count: ' + document.querySelectorAll('.project-item').length + ' project(s) found.',
             'color:#34d399;font-size:10px;font-family:monospace;');
     </script>
+<script>
+document.querySelectorAll('#aethor-close-btn').forEach(b=>b.setAttribute('aria-label','Close Aethor chat'));
+document.getElementById('aethor-round-btn').setAttribute('aria-label','Open Aethor chat');
+document.querySelector('.explainer-close').setAttribute('aria-label','Close paper details');
+document.querySelectorAll('.form-cosmic input,.form-cosmic textarea').forEach(f=>f.setAttribute('aria-label',f.placeholder));
+document.querySelectorAll('.research-star[onclick]').forEach(c=>{c.tabIndex=0;c.addEventListener('keydown',e=>{if(e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}})});
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(list=>list.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.credentials,.research-star,.stack-cluster,.collaborate-info-panel,.collaborate-form-panel').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
+</script>
 </body>
 
 </html>
